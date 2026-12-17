@@ -1,11 +1,12 @@
-<img width="498" height="207" alt="654731296-a153d333-d570-4188-90ea-f102531888b3" src="https://github.com/user-attachments/assets/1395fdaf-2e01-4f39-a180-464f34bf43c1" />
+<img width="736" height="1015" alt="bf833e8a25c9b482e8ea11ff7607e75f" src="https://github.com/user-attachments/assets/26e2df1d-6130-49d0-b4be-519efd6ea9dc" />
+
 
 
 
 $\{                             . . .}{\textbf{}}$
 
 
-$${\color{orange}do you really want to dig inside my mind and look inside there’s not a lot of good but hey hello.}$$
+$${\color{red}do you really want to dig inside my mind and look inside there’s not a lot of good but hey hello.}$$
 <!--
 **cursemanipulator/cursemanipulator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
